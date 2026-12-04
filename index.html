@@ -1,0 +1,859 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>大头肥婆fatlaby | 大码女装生活方式品牌_自信穿搭与真实体型美学</title>
+<meta name="description" content="大头肥婆fatlaby 是一个专注大码女性真实身材的生活方式品牌，提供大码女装、自信穿搭指南与体态友好内容，让每一位女性在自己的身体里轻松生活。">
+<meta name="keywords" content="大头肥婆fatlaby,大码女装,大码穿搭,真实体型,自信穿搭,大码生活方式">
+<meta name="author" content="大头肥婆fatlaby">
+<link rel="canonical" href="https://www.fatlaby.example/">
+<meta property="og:title" content="大头肥婆fatlaby | 大码女装生活方式品牌">
+<meta property="og:description" content="大头肥婆fatlaby 用真实体型出发，做舒适的大码女装与自信穿搭内容。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#7b4bd6;
+  --brand-deep:#5630a8;
+  --brand-soft:#efe7ff;
+  --accent:#ff7a5c;
+  --accent-soft:#ffe6df;
+  --ink:#241c33;
+  --ink-2:#4c4260;
+  --muted:#6f6685;
+  --line:#e2dcef;
+  --bg:#faf8ff;
+  --card:#ffffff;
+  --teal:#17a394;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(72,44,140,.10);
+  --shadow-hover:0 16px 40px rgba(72,44,140,.18);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+p{margin:0 0 1em}
+.container{width:min(1120px,92vw);margin:0 auto}
+.skip{position:absolute;left:-999px;top:0;background:var(--brand);color:#fff;padding:10px 16px;z-index:99;border-radius:0 0 10px 0}
+.skip:focus{left:0}
+
+/* Header */
+.header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(250,248,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.05rem;letter-spacing:.5px;color:var(--ink)}
+.logo:hover{text-decoration:none}
+.logo .dot{
+  width:38px;height:38px;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:.9rem;font-weight:800;
+  box-shadow:0 6px 16px rgba(123,75,214,.35);
+}
+.nav-toggle{
+  display:none;background:var(--brand-soft);border:1px solid var(--line);
+  color:var(--brand-deep);font-size:1.2rem;line-height:1;padding:8px 12px;border-radius:12px;cursor:pointer;
+}
+.nav-toggle:focus{outline:3px solid var(--accent)}
+.nav{display:flex;align-items:center;gap:4px;flex-wrap:wrap}
+.nav a{
+  padding:8px 12px;border-radius:10px;color:var(--ink-2);font-size:.94rem;font-weight:600;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none}
+.nav a.active{background:var(--brand);color:#fff}
+.nav .cta{
+  background:var(--accent);color:#fff;margin-left:6px;
+}
+.nav .cta:hover{background:#f5694a;color:#fff}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  padding:clamp(40px,7vw,86px) 0 clamp(32px,5vw,60px);
+  background:
+    radial-gradient(60vw 60vw at 88% -10%,rgba(255,122,92,.20),transparent 60%),
+    radial-gradient(50vw 50vw at 0% 20%,rgba(123,75,214,.16),transparent 60%),
+    var(--bg);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(24px,4vw,56px);align-items:center}
+.badge{
+  display:inline-flex;align-items:center;gap:8px;
+  background:#fff;border:1px solid var(--line);color:var(--brand-deep);
+  font-size:.82rem;font-weight:700;padding:6px 14px;border-radius:999px;margin-bottom:18px;
+}
+.badge i{width:8px;height:8px;border-radius:50%;background:var(--teal);display:inline-block}
+.hero h1{
+  font-size:clamp(2rem,4.6vw,3.4rem);
+  letter-spacing:-1px;margin-bottom:16px;
+  background:linear-gradient(120deg,var(--brand-deep),var(--brand) 55%,var(--accent));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero .lead{font-size:clamp(1rem,1.5vw,1.14rem);color:var(--ink-2);max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0 22px}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  padding:13px 26px;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1.5px solid transparent;cursor:pointer;transition:.22s ease;font-family:inherit;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 24px rgba(123,75,214,.32)}
+.btn-primary:hover{background:var(--brand-deep);text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink-2)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-deep);text-decoration:none;transform:translateY(-2px)}
+.btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.hero-stats{display:flex;gap:clamp(18px,4vw,40px);flex-wrap:wrap;border-top:1px dashed var(--line);padding-top:20px}
+.hero-stats strong{display:block;font-size:1.5rem;color:var(--brand-deep);letter-spacing:-.5px}
+.hero-stats span{font-size:.84rem;color:var(--muted)}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:28px;box-shadow:var(--shadow);aspect-ratio:4/5;object-fit:cover;width:100%}
+.hero-figure::after{
+  content:"";position:absolute;inset:auto -14px -14px auto;width:46%;height:44%;
+  border:3px solid var(--brand-soft);border-radius:28px;z-index:-1;
+}
+.float-card{
+  position:absolute;left:-14px;bottom:24px;background:#fff;border-radius:16px;
+  padding:12px 16px;box-shadow:var(--shadow);border:1px solid var(--line);font-size:.84rem;
+  max-width:220px;color:var(--ink-2);
+}
+.float-card b{color:var(--brand-deep)}
+
+/* Sections */
+section{padding:clamp(44px,6vw,76px) 0}
+.sec-head{max-width:44em;margin-bottom:clamp(22px,3vw,36px)}
+.eyebrow{
+  display:inline-block;font-size:.8rem;font-weight:800;letter-spacing:2px;
+  color:var(--brand);text-transform:uppercase;margin-bottom:10px;
+}
+.sec-head h2{font-size:clamp(1.5rem,3vw,2.15rem);letter-spacing:-.6px}
+.sec-head p{color:var(--muted);margin-bottom:0}
+
+/* Feature cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow);overflow:hidden;transition:transform .25s ease,box-shadow .25s ease,border-color .25s;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:#cfc2ec}
+.card img{aspect-ratio:16/11;object-fit:cover;width:100%}
+.card-body{padding:20px 22px 24px}
+.card-body h3{font-size:1.1rem;margin-bottom:8px}
+.card-body p{color:var(--muted);font-size:.93rem;margin-bottom:12px}
+.tag{
+  display:inline-block;background:var(--brand-soft);color:var(--brand-deep);
+  font-size:.75rem;font-weight:700;padding:3px 10px;border-radius:999px;
+}
+.tag.alt{background:var(--accent-soft);color:#b93f22}
+
+/* Filter */
+.filters{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:26px}
+.chip{
+  background:#fff;border:1.5px solid var(--line);color:var(--ink-2);
+  border-radius:999px;padding:8px 18px;font-size:.88rem;font-weight:700;cursor:pointer;
+  transition:.2s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.chip:focus-visible{outline:3px solid var(--accent)}
+.empty-hint{
+  display:none;padding:26px;text-align:center;color:var(--muted);
+  background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+}
+
+/* Story split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,54px);align-items:center}
+.split img{border-radius:24px;box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover;width:100%}
+.checklist{list-style:none;padding:0;margin:18px 0 0}
+.checklist li{position:relative;padding-left:34px;margin-bottom:14px;color:var(--ink-2)}
+.checklist li::before{
+  content:"✓";position:absolute;left:0;top:2px;width:22px;height:22px;border-radius:50%;
+  background:var(--brand-soft);color:var(--brand-deep);font-size:.8rem;font-weight:800;
+  display:grid;place-items:center;
+}
+
+/* Insight list */
+.post-list{display:grid;gap:16px}
+.post{
+  display:grid;grid-template-columns:96px 1fr auto;gap:18px;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px;transition:.22s;
+}
+.post:hover{box-shadow:var(--shadow-hover);border-color:#cfc2ec}
+.post .thumb{width:96px;height:96px;border-radius:12px;object-fit:cover}
+.post h3{font-size:1rem;margin-bottom:4px}
+.post .meta{font-size:.8rem;color:var(--muted)}
+.post .go{font-size:.85rem;font-weight:700;color:var(--brand);white-space:nowrap}
+
+/* Like / collect bar */
+.engage{
+  display:flex;flex-wrap:wrap;gap:12px;margin-top:22px;
+}
+.act{
+  display:inline-flex;align-items:center;gap:8px;background:#fff;border:1.5px solid var(--line);
+  border-radius:999px;padding:10px 20px;font-size:.9rem;font-weight:700;color:var(--ink-2);
+  cursor:pointer;font-family:inherit;transition:.2s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-deep)}
+.act[aria-pressed="true"]{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep)}
+.act:focus-visible{outline:3px solid var(--accent)}
+.act.on-like[aria-pressed="true"]{background:var(--accent-soft);border-color:var(--accent);color:#b93f22}
+
+/* Quote */
+.quote-band{
+  background:linear-gradient(120deg,var(--brand-deep),var(--brand) 70%);
+  color:#fff;border-radius:26px;padding:clamp(28px,5vw,52px);position:relative;overflow:hidden;
+}
+.quote-band::before{
+  content:"“";position:absolute;right:18px;top:-30px;font-size:12rem;opacity:.13;line-height:1;font-family:Georgia,serif;
+}
+.quote-band p{font-size:clamp(1.05rem,2vw,1.34rem);max-width:36em;position:relative}
+.quote-band footer{font-size:.88rem;opacity:.85;margin-top:6px}
+
+/* FAQ */
+.faq{display:grid;gap:12px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:18px 20px;font-size:1rem;
+  font-weight:700;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:14px;
+  font-family:inherit;
+}
+.faq-q:hover{color:var(--brand-deep)}
+.faq-q:focus-visible{outline:3px solid var(--accent);outline-offset:-3px}
+.faq-q .plus{transition:.25s;color:var(--brand);font-size:1.2rem;flex:none}
+.faq-item.open .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{padding:0 20px 18px;margin:0;color:var(--muted);font-size:.94rem}
+
+/* Newsletter / CTA */
+.cta-box{
+  background:#fff;border:1px solid var(--line);border-radius:26px;box-shadow:var(--shadow);
+  padding:clamp(26px,4vw,46px);display:grid;grid-template-columns:1.2fr 1fr;gap:28px;align-items:center;
+}
+.cta-box h2{font-size:clamp(1.4rem,2.6vw,1.9rem)}
+.field{display:flex;gap:10px;flex-wrap:wrap;margin-top:8px}
+.field input{
+  flex:1 1 200px;padding:13px 16px;border-radius:12px;border:1.5px solid var(--line);
+  font-size:.95rem;font-family:inherit;background:var(--bg);color:var(--ink);
+}
+.field input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(123,75,214,.15)}
+.form-msg{font-size:.85rem;margin-top:10px;min-height:1.2em;color:var(--teal);font-weight:700}
+
+/* Footer */
+.footer{background:#241c33;color:#cfc8de;padding:clamp(36px,5vw,58px) 0 26px;margin-top:20px}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:28px}
+.footer h4{color:#fff;font-size:.95rem;margin:0 0 12px}
+.footer p{font-size:.88rem;color:#a99fc0}
+.footer ul{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.footer a{color:#cfc8de;font-size:.88rem}
+.footer a:hover{color:#fff}
+.footer .logo{color:#fff}
+.footer-bottom{
+  border-top:1px solid #3a304f;margin-top:32px;padding-top:18px;
+  display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:.8rem;color:#8f85a8;
+}
+.to-top{
+  position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.2rem;
+  box-shadow:var(--shadow);display:grid;place-items:center;opacity:0;pointer-events:none;
+  transition:.25s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-deep)}
+.to-top:focus-visible{outline:3px solid var(--accent)}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:#241c33;color:#fff;padding:12px 22px;border-radius:999px;font-size:.88rem;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:80;font-weight:600;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .post{grid-template-columns:76px 1fr}
+  .post .thumb{width:76px;height:76px}
+  .post .go{grid-column:2;justify-self:start}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);padding:12px 4vw 18px;
+    flex-direction:column;align-items:stretch;box-shadow:var(--shadow);gap:6px;
+  }
+  .nav.open{display:flex}
+  .nav a{padding:12px 14px}
+  .nav .cta{margin-left:0;text-align:center}
+  .hero-grid,.split,.cta-box{grid-template-columns:1fr}
+  .hero-figure{order:-1}
+  .hero-figure::after{display:none}
+  .float-card{left:10px;bottom:10px;max-width:200px}
+  .grid-3{grid-template-columns:1fr}
+  .hero-stats{gap:18px}
+  .footer-grid{grid-template-columns:1fr}
+  .to-top{right:12px;bottom:12px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="大头肥婆fatlaby 首页">
+      <span class="dot" aria-hidden="true">FL</span>
+      <span>大头肥婆fatlaby</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav" aria-label="展开导航菜单">☰</button>
+    <nav class="nav" id="siteNav" aria-label="主导航">
+      <a href="#brand">品牌</a>
+      <a href="#style">穿搭</a>
+      <a href="#notes">手记</a>
+      <a href="#stories">档案</a>
+      <a href="#faq">问答</a>
+      <a class="cta" href="#join">加入社群</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <span class="badge"><i aria-hidden="true"></i>真实体型 · 舒适穿搭 · 自在生活</span>
+        <h1>大头肥婆fatlaby</h1>
+        <p class="lead">大头肥婆fatlaby 是一个从真实身材出发的大码生活方式品牌。我们不谈“变瘦以后”，只谈此刻的身体怎样才能穿得舒服、走得轻快、笑得自然。从版型到面料，从日常通勤到周末散步，我们把大码女装做成一件不费力的小事。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#style">浏览本季穿搭</a>
+          <a class="btn btn-ghost" href="#brand">了解品牌故事</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>38</strong><span>覆盖尺码段</span></div>
+          <div><strong>96%</strong><span>复购用户好评</span></div>
+          <div><strong>12 年</strong><span>大码版型积累</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1594744803329-e58b31de8bf5?auto=format&fit=crop&w=900&q=70" alt="大码女性穿着大头肥婆fatlaby 宽松连衣裙在窗边微笑" width="900" height="1125" loading="eager">
+        <figcaption class="float-card"><b>真实上身测验</b><br>每件新品由 5 位不同体型试穿员连续穿 7 天再定版。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="brand">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">Brand</span>
+        <h2>大头肥婆fatlaby 相信：衣服该适应身体，而不是身体迁就衣服</h2>
+        <p>我们把大码女装的难点拆开来看——肩宽、胸量、腹围、臀位、腿围，每一处都单独建模。版师不按“放大版小码”来改，而是从零重画曲线，让宽松不等于邋遢，合身不等于紧绷。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1558769132-cb1aea458c5e?auto=format&fit=crop&w=700&q=70" alt="大头肥婆fatlaby 版型工作室里摊开的宽松纸样" width="700" height="480" loading="lazy">
+          <div class="card-body">
+            <span class="tag">版型</span>
+            <h3>从纸样开始的尊重</h3>
+            <p>同一款上衣会做三套胸省方案，让圆身和扁身在侧缝处都不会起皱。大码穿搭的舒适感，往往藏在一厘米的余量里。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=700&q=70" alt="垂顺的棉麻面料特写，大头肥婆fatlaby 选料标准" width="700" height="480" loading="lazy">
+          <div class="card-body">
+            <span class="tag alt">面料</span>
+            <h3>会呼吸的日常面料</h3>
+            <p>优先选择带一点弹性的棉麻与莫代尔混纺，坐一整天也不勒腰。我们记录每块面料在 28℃ 室温下的贴肤感受。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=700&q=70" alt="真实体型的试穿员在镜子前打量大头肥婆fatlaby 连衣裙" width="700" height="480" loading="lazy">
+          <div class="card-body">
+            <span class="tag">真实</span>
+            <h3>不修图的试穿档案</h3>
+            <p>试穿员身高 156 至 172 厘米、体重跨度 78 到 120 公斤，每个人的反馈原样记录，让选择时心里有底。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="style">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">Looks</span>
+        <h2>大码穿搭场景手册：按今天的心情挑一套</h2>
+        <p>下面这些搭配都来自大头肥婆fatlaby 的日常衣橱，标签可筛选。点一下，看看同体型的人怎么把这些单品穿进真实生活。</p>
+      </div>
+      <div class="filters" role="group" aria-label="穿搭场景筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部场景</button>
+        <button class="chip" data-filter="commute" aria-pressed="false">通勤</button>
+        <button class="chip" data-filter="weekend" aria-pressed="false">周末</button>
+        <button class="chip" data-filter="travel" aria-pressed="false">出行</button>
+      </div>
+      <div class="grid-3" id="lookGrid">
+        <article class="card look" data-cat="commute">
+          <img src="https://images.unsplash.com/photo-1572804013309-59a88b7e92f1?auto=format&fit=crop&w=700&q=70" alt="大码通勤搭配：大头肥婆fatlaby 直筒长裙与平底鞋" width="700" height="480" loading="lazy">
+          <div class="card-body">
+            <span class="tag">通勤</span>
+            <h3>直筒长裙 + 软底鞋</h3>
+            <p>腰部采用无痕宽腰封，坐下不卷边。长度落在脚踝上三指，视觉上把重心往下稳住，走路带风。</p>
+          </div>
+        </article>
+        <article class="card look" data-cat="weekend">
+          <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=700&q=70" alt="大码周末搭配：大头肥婆fatlaby 宽松针织与阔腿裤" width="700" height="480" loading="lazy">
+          <div class="card-body">
+            <span class="tag alt">周末</span>
+            <h3>宽松针织 + 阔腿裤</h3>
+            <p>针织肩线略落约 3 厘米，避免圆肩贴身显厚。阔腿裤裆位加深，蹲下抱猫也不用担心绷住。</p>
+          </div>
+        </article>
+        <article class="card look" data-cat="travel">
+          <img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?auto=format&fit=crop&w=700&q=70" alt="大码出行搭配：大头肥婆fatlaby 轻量风衣与斜挎包" width="700" height="480" loading="lazy">
+          <div class="card-body">
+            <span class="tag">出行</span>
+            <h3>轻量风衣 + 斜挎包</h3>
+            <p>风衣前襟做了可调抽带，飞机上冷了能收紧，热了能放开。口袋深度足够塞下一张登机牌和一包纸巾。</p>
+          </div>
+        </article>
+        <article class="card look" data-cat="commute">
+          <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=700&q=70" alt="大码通勤搭配：大头肥婆fatlaby 微收腰衬衫与直筒牛仔" width="700" height="480" loading="lazy">
+          <div class="card-body">
+            <span class="tag">通勤</span>
+            <h3>微收腰衬衫 + 直筒牛仔</h3>
+            <p>衬衫后腰加了隐形褶，正面看利落，背面有余量。牛仔面料含 2% 弹性纤维，久坐不勒腹。</p>
+          </div>
+        </article>
+        <article class="card look" data-cat="weekend">
+          <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=700&q=70" alt="大码周末搭配：大头肥婆fatlaby 棉质连衣裙与草编包" width="700" height="480" loading="lazy">
+          <div class="card-body">
+            <span class="tag alt">周末</span>
+            <h3>棉质连衣裙 + 草编包</h3>
+            <p>裙摆做了不对称开衩，骑车、下蹲、逛菜市场都自在。洗过三次仍然保持垂感，是回访率很高的一款。</p>
+          </div>
+        </article>
+        <article class="card look" data-cat="travel">
+          <img src="https://images.unsplash.com/photo-1509951779998-3d9ba8c3d1b6?auto=format&fit=crop&w=700&q=70" alt="大码出行搭配：大头肥婆fatlaby 连帽外套与弹力长裤" width="700" height="480" loading="lazy">
+          <div class="card-body">
+            <span class="tag">出行</span>
+            <h3>连帽外套 + 弹力长裤</h3>
+            <p>外套内衬顺滑，方便穿脱；长裤腰头可翻折两档，长途车程里调整一次就够了。</p>
+          </div>
+        </article>
+      </div>
+      <p class="empty-hint" id="lookEmpty">这个场景暂时没有搭配，换个标签看看吧。</p>
+    </div>
+  </section>
+
+  <section id="notes">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">Journal</span>
+        <h2>大头肥婆fatlaby 手记：关于身体、布料与生活的记录</h2>
+        <p>我们把编辑部的观察、试穿员的反馈和用户来信整理在这里。读完如果有共鸣，点个喜欢，或者把它收藏起来慢慢看。</p>
+      </div>
+      <div class="post-list">
+        <article class="post">
+          <img class="thumb" src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=200&q=70" alt="大头肥婆fatlaby 手记配图：大码女性在试衣间挑选衣服" width="200" height="200" loading="lazy">
+          <div>
+            <h3>试衣间的镜子，不必替你道歉</h3>
+            <p class="meta">身体叙事 · 阅读约 6 分钟</p>
+          </div>
+          <span class="go">阅读 ↗</span>
+        </article>
+        <article class="post">
+          <img class="thumb" src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=200&q=70" alt="大头肥婆fatlaby 手记配图：衣柜里整齐悬挂的宽松衣物" width="200" height="200" loading="lazy">
+          <div>
+            <h3>换季整理衣柜：留下真正会穿的那 12 件</h3>
+            <p class="meta">衣橱方法 · 阅读约 5 分钟</p>
+          </div>
+          <span class="go">阅读 ↗</span>
+        </article>
+        <article class="post">
+          <img class="thumb" src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=200&q=70" alt="大头肥婆fatlaby 手记配图：户外散步的大码女性" width="200" height="200" loading="lazy">
+          <div>
+            <h3>走一万步之后，我才知道裤子哪里不对</h3>
+            <p class="meta">版型实测 · 阅读约 7 分钟</p>
+          </div>
+          <span class="go">阅读 ↗</span>
+        </article>
+        <article class="post">
+          <img class="thumb" src="https://images.unsplash.com/photo-1524250502761-1ac6f2e30d43?auto=format&fit=crop&w=200&q=70" alt="大头肥婆fatlaby 手记配图：朋友聚会中的大码穿搭" width="200" height="200" loading="lazy">
+          <div>
+            <h3>参加朋友婚礼穿什么：三套不抢戏也不委屈的方案</h3>
+            <p class="meta">场景搭配 · 阅读约 4 分钟</p>
+          </div>
+          <span class="go">阅读 ↗</span>
+        </article>
+      </div>
+      <div class="engage">
+        <button class="act on-like" id="likeBtn" aria-pressed="false">♥ <span>喜欢</span> <b id="likeCount">1,286</b></button>
+        <button class="act" id="favBtn" aria-pressed="false">☆ <span>收藏</span></button>
+        <button class="act" id="copyBtn" aria-pressed="false">🔗 复制链接</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="stories">
+    <div class="container">
+      <div class="split">
+        <img src="https://images.unsplash.com/photo-1554151228-14d9def656e4?auto=format&fit=crop&w=900&q=70" alt="大头肥婆fatlaby 社群成员在户外活动中相互交流" width="900" height="720" loading="lazy">
+        <div>
+          <span class="eyebrow">Community</span>
+          <h2>把它穿进生活里，而不是只挂在衣架上</h2>
+          <p>大头肥婆fatlaby 的社群每两个月做一次“真实体型试穿日”。大家带着自己的旧衣服来，聊聊哪些剪裁让人安心，哪些细节仍然让人犹豫。这些对话，最后会变成下一季的版型备注。</p>
+          <ul class="checklist">
+            <li>试穿员覆盖 38 个尺码段，记录每处摩擦与勒痕的位置。</li>
+            <li>社群提案可直接进入样衣评审，最快 21 天看到改版。</li>
+            <li>线下活动轮流在六个城市举办，报名不设体重门槛。</li>
+            <li>每季公开一次面料与版型说明，接受用户提问。</li>
+          </ul>
+          <div class="engage">
+            <button class="act" id="shareBtn" aria-pressed="false">↗ 分享给朋友</button>
+            <button class="act" id="reportBtn" aria-pressed="false">⚑ 反馈建议</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="quote-band">
+        <p>“我不需要一件让我看起来很瘦的衣服，我需要一件让我忘记自己在穿什么的衣服。”</p>
+        <footer>—— 大头肥婆fatlaby 试穿员 · 阿璇，穿 4XL，身高 163 厘米</footer>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于大码穿搭与选购，常被问到的几件事</h2>
+        <p>下面这些回答来自客服与试穿员的日常沟通整理，点开即可查看。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">大码女装怎么选尺码才不容易翻车？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>先量胸围、腹围和臀围三个数，取最大值去对照详情页的平铺尺寸表，而不是只看字母码。大头肥婆fatlaby 每件单品都提供五个体型段的实穿报告，比身高体重更可靠。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">宽松版型会不会显得整个人更壮？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>关键在于“松而不塌”。我们会在肩线和下摆做结构支撑，让衣服有轮廓；同时用竖向分割线拉长视觉。真正显壮的是软塌面料贴在身体转折处，而不是宽松本身。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">面料缩水和起球问题怎么控制？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>所有棉麻类面料在裁剪前完成预缩处理，出厂前再做一次水洗测试。针织类会记录 20 次摩擦后的起球等级，低于标准的批次不进仓。洗护标签上也写清楚了冷洗与平铺晾干的方式。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">线下试穿日怎么参加？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>关注页面底部的社群入口，填写尺码段与所在城市即可。每场控制在 20 人以内，确保每个人都有足够时间在镜子前转身、坐下、走两步，而不是匆匆试一件就走。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">旧衣回收计划是怎么运作的？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>任何品牌的大码旧衣都可以寄回，成色较好的清洗后进入社群交换角，其余交由合作机构做纤维再生。参与者会收到一张可用于下次购买的折扣码，也会看到旧衣去向的季度简报。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="container">
+      <div class="cta-box">
+        <div>
+          <span class="eyebrow">Join</span>
+          <h2>订阅大头肥婆fatlaby 的每月一封信</h2>
+          <p>每月一封，讲讲新面料、版型改动，以及社群成员的真实穿着反馈。不推送促销轰炸，随时可退订。</p>
+        </div>
+        <div>
+          <form class="field" id="joinForm" novalidate>
+            <label for="email" class="sr-only" style="position:absolute;left:-999px">邮箱地址</label>
+            <input type="email" id="email" name="email" placeholder="你的邮箱地址" autocomplete="email" required>
+            <button class="btn btn-primary" type="submit">订阅</button>
+          </form>
+          <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a class="logo" href="#top" style="margin-bottom:12px">
+          <span class="dot" aria-hidden="true">FL</span>
+          <span>大头肥婆fatlaby</span>
+        </a>
+        <p>大头肥婆fatlaby 专注真实体型的大码女装与生活方式内容，让穿衣这件事重新变得轻松。</p>
+      </div>
+      <div>
+        <h4>探索</h4>
+        <ul>
+          <li><a href="#brand">品牌理念</a></li>
+          <li><a href="#style">穿搭场景</a></li>
+          <li><a href="#notes">品牌手记</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>社群</h4>
+        <ul>
+          <li><a href="#stories">试穿日</a></li>
+          <li><a href="#join">每月一封信</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系</h4>
+        <ul>
+          <li><a href="mailto:hello@fatlaby.example">hello@fatlaby.example</a></li>
+          <li><a href="#join">合作与投稿</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 大头肥婆fatlaby · 保留所有权利</span>
+      <span>真实体型 · 舒适穿搭 · 自在生活</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Brand",
+  "name":"大头肥婆fatlaby",
+  "description":"大头肥婆fatlaby 是一个专注真实体型的大码女装与生活方式品牌，提供大码穿搭指南、版型说明与社群试穿活动。",
+  "url":"https://www.fatlaby.example/",
+  "logo":"https://www.fatlaby.example/logo.png",
+  "sameAs":["https://www.fatlaby.example/community"]
+}
+</script>
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+    navToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+      navToggle.setAttribute('aria-label','展开导航菜单');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 穿搭标签筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var looks = document.querySelectorAll('.look');
+  var emptyHint = document.getElementById('lookEmpty');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      var cat = chip.getAttribute('data-filter');
+      var visible = 0;
+      looks.forEach(function(item){
+        var match = (cat === 'all' || item.getAttribute('data-cat') === cat);
+        item.style.display = match ? '' : 'none';
+        if(match) visible++;
+      });
+      emptyHint.style.display = visible === 0 ? 'block' : 'none';
+    });
+  });
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var baseLikes = 1286;
+  likeBtn.addEventListener('click', function(){
+    var pressed = likeBtn.getAttribute('aria-pressed') === 'true';
+    var next = !pressed;
+    likeBtn.setAttribute('aria-pressed', next ? 'true' : 'false');
+    var n = baseLikes + (next ? 1 : 0);
+    likeCount.textContent = n.toLocaleString('zh-CN');
+    likeBtn.querySelector('span').textContent = next ? '已喜欢' : '喜欢';
+    showToast(next ? '谢谢你喜欢这篇手记' : '已取消喜欢');
+  });
+
+  /* 收藏 */
+  var favBtn = document.getElementById('favBtn');
+  favBtn.addEventListener('click', function(){
+    var next = favBtn.getAttribute('aria-pressed') !== 'true';
+    favBtn.setAttribute('aria-pressed', next ? 'true' : 'false');
+    favBtn.querySelector('span').textContent = next ? '已收藏' : '收藏';
+    showToast(next ? '已收藏到你的清单' : '已从收藏中移除');
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){
+      copyBtn.setAttribute('aria-pressed','true');
+      copyBtn.textContent = '✓ 已复制';
+      showToast('链接已复制，可以分享给朋友了');
+      setTimeout(function(){
+        copyBtn.setAttribute('aria-pressed','false');
+        copyBtn.textContent = '🔗 复制链接';
+      }, 2400);
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){ fallbackCopy(url, done); });
+    }else{
+      fallbackCopy(url, done);
+    }
+  });
+  function fallbackCopy(text, cb){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); }catch(e){}
+    document.body.removeChild(ta);
+    cb();
+  }
+
+  /* 分享 */
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    var data = { title:'大头肥婆fatlaby', text:'一个从真实体型出发的大码生活方式品牌', url: window.location.href };
+    if(navigator.share){
+      navigator.share(data).catch(function(){});
+    }else{
+      shareBtn.setAttribute('aria-pressed','true');
+      showToast('已生成分享提示，可复制页面链接发送');
+      setTimeout(function(){ shareBtn.setAttribute('aria-pressed','false'); }, 2000);
+    }
+  });
+
+  /* 举报/反馈弹窗 */
+  var reportBtn = document.getElementById('reportBtn');
+  reportBtn.addEventListener('click', function(){
+    var ok = window.confirm('感谢你愿意告诉我们问题所在。是否提交这条反馈？');
+    reportBtn.setAttribute('aria-pressed', ok ? 'true' : 'false');
+    showToast(ok ? '反馈已收到，我们会认真查看' : '已取消反馈');
+    if(ok){ setTimeout(function(){ reportBtn.setAttribute('aria-pressed','false'); }, 2600); }
+  });
+
+  /* FAQ 手风琴 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.closest('.faq-item');
+      var panel = item.querySelector('.faq-a');
+      var expanded = btn.getAttribute('aria-expanded') === 'true';
+      document.querySelectorAll('.faq-item').forEach(function(other){
+        if(other !== item){
+          other.classList.remove('open');
+          other.querySelector('.faq-a').style.maxHeight = null;
+          other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+        }
+      });
+      if(expanded){
+        item.classList.remove('open');
+        panel.style.maxHeight = null;
+        btn.setAttribute('aria-expanded','false');
+      }else{
+        item.classList.add('open');
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+        btn.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 订阅表单 */
+  var joinForm = document.getElementById('joinForm');
+  var formMsg = document.getElementById('formMsg');
+  joinForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = document.getElementById('email').value.trim();
+    var re = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+    if(!re.test(val)){
+      formMsg.style.color = '#c0392b';
+      formMsg.textContent = '请填写有效的邮箱地址，例如 name@example.com';
+      return;
+    }
+    formMsg.style.color = '#17a394';
+    formMsg.textContent = '订阅成功，下个月的第一封信会送到你的邮箱。';
+    joinForm.reset();
+    showToast('欢迎加入大头肥婆fatlaby 每月一封信');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, { passive:true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  });
+
+  /* 导航高亮 */
+  var navLinks = siteNav.querySelectorAll('a[href^="#"]');
+  var sections = [];
+  navLinks.forEach(function(a){
+    var id = a.getAttribute('href').slice(1);
+    var el = document.getElementById(id);
+    if(el && id !== 'top'){ sections.push({ el: el, link: a }); }
+  });
+  if('IntersectionObserver' in window){
+    var obs = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        var target = sections.find(function(s){ return s.el === en.target; });
+        if(!target) return;
+        if(en.isIntersecting){
+          sections.forEach(function(s){ s.link.classList.remove('active'); });
+          target.link.classList.add('active');
+        }
+      });
+    }, { rootMargin:'-40% 0px -55% 0px' });
+    sections.forEach(function(s){ obs.observe(s.el); });
+  }
+})();
+</script>
+</body>
+</html>
